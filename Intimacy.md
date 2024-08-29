@@ -1,4 +1,4 @@
-The kill satiety need is the game mechanic that controls the [need](https://rimworldwiki.com/wiki/Need) of [Characters](https://rimworldwiki.com/wiki/Characters) with the [[Dyadic Hormonal Regulation]] gene to seek out an initiate intimate contact with other characters. 
+The kill satiety need is the game mechanic that controls the [need](https://rimworldwiki.com/wiki/Need) of [Characters](https://rimworldwiki.com/wiki/Characters) with the [[Dyadic Hormonal Regulation|Genes]] gene to seek out an initiate intimate contact with other characters. 
 
 ## Levels of Intimacy
 
