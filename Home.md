@@ -1,0 +1,1 @@
+This is where the documentation for the game mechanics of the Gynoterasi mod lives. The idea is that this wiki would cover the Gynoterasi mod with the same depth as the Rimworld wiki covers the rest of the wiki, so that if you need information on how a mechanic works, you can come here for exhaustive information.
